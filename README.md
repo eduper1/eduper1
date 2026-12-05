@@ -23,6 +23,21 @@ Plus the parts that hold a business together: multi-tenant client accounts with 
 InvoiceNinja (quotes, invoices, recurring billing, PDF documents with traceable downloads), and the CI that keeps it
 all honest.
 
+## Independent projects (CS50 Web Programming, Harvard)
+
+Built solo, each one specified, designed and finished by me.
+
+- **[Library Management System](https://lms-python-react.vercel.app)** (capstone). Full-stack LMS with a Django REST
+  Framework backend and a React + TypeScript frontend: cataloging, borrowing and returns, overdue fines paid by
+  M-Pesa STK push, email verification, role-based access, and real-time chat and notifications over WebSockets.
+  Deployed on Render and Vercel with PostgreSQL, Redis and Cloudflare R2 media storage.
+- **[Network](https://github.com/eduper1/network)**. A Twitter-like social network in Django and JavaScript: posts,
+  follows, likes, in-place editing and pagination, with model tests run by GitHub Actions.
+- **[Mail](https://github.com/eduper1/MAIL)**. A single-page email client in JavaScript that sends, receives,
+  archives and replies to mail through a Django JSON API.
+- **[Commerce](https://github.com/eduper1/E-commerce-Django)**. An eBay-style auction site in Django: listings,
+  bidding, comments, watchlists and categories.
+
 ## Stack
 
 `Python` · `Django REST Framework` · `TypeScript` · `Next.js` · `React` · `Tailwind CSS` · `PostgreSQL` · `Redis`
@@ -39,4 +54,4 @@ English, Swahili, Somali and Arabic.
 - Work: [nebulasynth.com](https://nebulasynth.com) · [sales@nebulasynth.com](mailto:sales@nebulasynth.com)
 - X: [@sirus_click](https://x.com/sirus_click)
 
-The public repositories below are earlier learning and practice projects (Python, Django, Java, JavaScript).
+The other public repositories below are earlier learning and practice projects (Python, Django, Java, JavaScript).
