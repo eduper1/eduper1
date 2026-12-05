@@ -27,10 +27,10 @@ all honest.
 
 Built solo, each one specified, designed and finished by me.
 
-- **[Library Management System](https://lms-python-react.vercel.app)** (capstone). Full-stack LMS with a Django REST
-  Framework backend and a React + TypeScript frontend: cataloging, borrowing and returns, overdue fines paid by
+- **[Library Management System](https://github.com/eduper1/LMS_python_React)** (capstone). Full-stack LMS with a Django
+  REST Framework backend and a React + TypeScript frontend: cataloging, borrowing and returns, overdue fines paid by
   M-Pesa STK push, email verification, role-based access, and real-time chat and notifications over WebSockets.
-  Deployed on Render and Vercel with PostgreSQL, Redis and Cloudflare R2 media storage.
+  Built for PostgreSQL, Redis and Cloudflare R2 media storage, with Docker Compose for local runs.
 - **[Network](https://github.com/eduper1/network)**. A Twitter-like social network in Django and JavaScript: posts,
   follows, likes, in-place editing and pagination, with model tests run by GitHub Actions.
 - **[Mail](https://github.com/eduper1/MAIL)**. A single-page email client in JavaScript that sends, receives,
