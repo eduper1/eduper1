@@ -1,91 +1,42 @@
-👋 Hi there! I am ** Mohamed **
+# Hi, I'm Mohamed
 
-I'm currently:
-- 🔭 Working on open source projects
-- 🌱 Sharpening my Python skills
-- Learnig Java
-- 👯 Looking to collaborate on open source projects
+**Founder and software engineer at [NebulaSynth LTD](https://nebulasynth.com)**, Mombasa, Kenya.
 
-💬 Ask me about Python, Django, HTML, CSS, Java, JavaScript, and React.
+I design, build and run production software for businesses: web platforms, payments, billing, and the automation
+around them. Most of my work since 2025 lives in the private repositories of the
+[NebulaSynth](https://github.com/NebulaSynth) organization, so the contribution graph here only shows part of it.
 
-📫 Reach me on Twitter: [@sirus_click](https://twitter.com/sirus_click)
+## What I've built
 
----
+**Multi-gateway payments engine.** One payment layer for M-Pesa (STK push, QR, C2B), Airtel Money, Flutterwave and
+Stripe. Gateway adapters behind a common interface, verified public callbacks, idempotent settlement, automatic
+matching of manual Pay Bill payments to invoices, and M-Pesa B2C payouts to clients we collect for.
 
-## My Links
+**Social media publishing system.** Compose once, publish to Facebook, Instagram, Threads, LinkedIn, YouTube and
+TikTok through each platform's API. Server-side OAuth with encrypted tokens, a lease-based worker with per-destination
+status and safe retries, comment and metrics sync, and a no-login portal where clients approve their own posts.
 
-- Personal website: [sirus.click](https://sirus.click/)
-- Twitter: [@sirus_click](https://twitter.com/sirus_click)
+**AI video pipeline.** Explainer and short-form videos generated from a brief, rendered on serverless GPU workers
+(RunPod) with a local fallback, multilingual captions and voice-overs, and a queue that survives worker restarts.
 
----
+Plus the parts that hold a business together: multi-tenant client accounts with tested data isolation, billing on
+InvoiceNinja (quotes, invoices, recurring billing, PDF documents with traceable downloads), and the CI that keeps it
+all honest.
 
-## OOP Code Snippet
+## Stack
 
-```python
-class Intro:
-    def __init__(self, name: str, gender: str, role: str, hobby: str):
-        self.name = name
-        self.gender = gender
-        self.__role = role
-        self.hobby = hobby
+`Python` · `Django REST Framework` · `TypeScript` · `Next.js` · `React` · `Tailwind CSS` · `PostgreSQL` · `Redis`
+· `Docker` · `GitHub Actions` · `Linux`
 
-    def hi(self):
-        return f'Hi! I am {self.name}, a {self.__role}. I speak: English, Swahili, Somali & Arabic. I like science, computer, and {self.hobby}'
+Also: `Java`, `JavaScript`, `SQL`, `HTML/CSS`.
 
-me = Intro('Mohamed', 'M', 'Programmer and ICT', 'robotics(Battlebot channel)')
-print(me.hi())
-```
+## Languages
 
----
+English, Swahili, Somali and Arabic.
 
-## Statistics
+## Contact
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eduper1&count_private=true&show_icons=true&theme=cobalt)](https://github.com/anuraghazra/github-readme-stats)
+- Work: [nebulasynth.com](https://nebulasynth.com) · [sales@nebulasynth.com](mailto:sales@nebulasynth.com)
+- X: [@sirus_click](https://x.com/sirus_click)
 
-![Profile Views](https://komarev.com/ghpvc/?username=eduper1&label=Profile%20views&color=ad7fa8&style=flat)
-
-[![Twitter Follow](https://img.shields.io/twitter/follow/sirus_click?logo=twitter&style=for-the-badge)](https://twitter.com/sirus_click)
-
----
-
-## Languages and Tools
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=eduper1)](https://github.com/anuraghazra/github-readme-stats)
-
-<p align="left"> 
-  <a href="https://www.w3schools.com/css/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://www.djangoproject.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-original.svg" alt="django" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://sass-lang.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/>
-  </a>
-  <a href="https://www.sqlite.org/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/>
-  </a>
-</p>
-
-<h3 align="left">Support:</h3>
-
-<a href="https://www.buymeacoffee.com/eduper1">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="eduper1" />
-</a>
-
-Feel free to connect and collaborate! 🚀
+The public repositories below are earlier learning and practice projects (Python, Django, Java, JavaScript).
