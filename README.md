@@ -19,6 +19,11 @@ status and safe retries, comment and metrics sync, and a no-login portal where c
 **AI video pipeline.** Explainer and short-form videos generated from a brief, rendered on serverless GPU workers
 (RunPod) with a local fallback, multilingual captions and voice-overs, and a queue that survives worker restarts.
 
+**[Moto Log](https://bike.nebulasynth.com).** An installable, offline-first logbook for motorbikes: fuel, services,
+repairs and expenses with GPS-tagged stations and mechanic shops, fuel efficiency (km/L) and spend charts, CSV and
+Excel import, a catalogue of bikes common in Kenya, next-service suggestions with Discord reminders, and route
+planning with fuel cost estimates that still opens offline.
+
 Plus the parts that hold a business together: multi-tenant client accounts with tested data isolation, billing on
 InvoiceNinja (quotes, invoices, recurring billing, PDF documents with traceable downloads), and the CI that keeps it
 all honest.
